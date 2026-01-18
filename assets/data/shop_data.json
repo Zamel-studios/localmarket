@@ -1,0 +1,390 @@
+{
+  "shop_info": {
+    "name": "رواد التسويق",
+    "description": "وكالتك التسويقية الإبداعية لتطوير أعمالك وتحقيق أهدافك التسويقية بأحدث الاستراتيجيات",
+    "phone": "+962775526578",
+    "email": "rowadbanisaker@gmail.com",
+    "address": "عمان، الأردن",
+    "working_hours": "الأحد - الخميس: 9:00 ص - 6:00 م",
+    "whatsapp": "+962775526578",
+    "social": {
+      "facebook": " ",
+      "instagram": ""
+    }
+  },
+  "categories": [
+    {
+      "id": "cat_1",
+      "name_ar": "إدارة السوشيال ميديا",
+      "description_ar": "إدارة احترافية لحساباتك",
+      "icon": "📱",
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800"
+    },
+    {
+      "id": "cat_2",
+      "name_ar": "التصوير والإنتاج",
+      "description_ar": "تصوير احترافي ومونتاج",
+      "icon": "📸",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800"
+    },
+    {
+      "id": "cat_3",
+      "name_ar": "التصميم الجرافيكي",
+      "description_ar": "تصاميم إبداعية مميزة",
+      "icon": "🎨",
+      "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800"
+    },
+    {
+      "id": "cat_4",
+      "name_ar": "الإعلانات الممولة",
+      "description_ar": "حملات إعلانية فعالة",
+      "icon": "📊",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+    },
+    {
+      "id": "cat_5",
+      "name_ar": "تطوير المواقع",
+      "description_ar": "مواقع إلكترونية احترافية",
+      "icon": "💻",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+    },
+    {
+      "id": "cat_6",
+      "name_ar": "استشارات تسويقية",
+      "description_ar": "خطط تسويقية استراتيجية",
+      "icon": "💡",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800"
+    }
+  ],
+  "services": [
+    {
+      "id": "serv_1",
+      "name_ar": "إدارة حسابات السوشيال ميديا",
+      "description_ar": "إدارة شاملة لحساباتك على جميع منصات التواصل الاجتماعي مع محتوى إبداعي يومي",
+      "icon": "📱",
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800",
+      "base_price": 300,
+      "price_note": "300 دينار شهرياً",
+      "includes": [
+        "30 منشور شهرياً",
+        "تصميم جرافيك احترافي",
+        "رد على التعليقات",
+        "تقرير شهري مفصل",
+        "استراتيجية محتوى"
+      ]
+    },
+    {
+      "id": "serv_2",
+      "name_ar": "التصوير الاحترافي",
+      "description_ar": "خدمات تصوير احترافية للمنتجات والفيديوهات الدعائية بأحدث المعدات",
+      "icon": "📸",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800",
+      "base_price": 150,
+      "price_note": "150 دينار للجلسة",
+      "includes": [
+        "جلسة تصوير 3 ساعات",
+        "معدات احترافية",
+        "معالجة الصور",
+        "50 صورة نهائية",
+        "توصيل سريع"
+      ]
+    },
+    {
+      "id": "serv_3",
+      "name_ar": "إنتاج الفيديو",
+      "description_ar": "إنتاج فيديوهات دعائية احترافية للمنتجات والخدمات",
+      "icon": "🎬",
+      "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800",
+      "base_price": 400,
+      "price_note": "يبدأ من 400 دينار",
+      "includes": [
+        "سيناريو إبداعي",
+        "تصوير احترافي",
+        "مونتاج وموسيقى",
+        "مؤثرات بصرية",
+        "3 مراجعات مجانية"
+      ]
+    },
+    {
+      "id": "serv_4",
+      "name_ar": "حملات إعلانية ممولة",
+      "description_ar": "إدارة حملات إعلانية ممولة على فيسبوك وإنستغرام وجوجل",
+      "icon": "📊",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+      "base_price": 200,
+      "price_note": "200 دينار + ميزانية الإعلان",
+      "includes": [
+        "دراسة الجمهور المستهدف",
+        "تصميم الإعلانات",
+        "إدارة يومية",
+        "تحسين مستمر",
+        "تقارير أسبوعية"
+      ]
+    },
+    {
+      "id": "serv_5",
+      "name_ar": "تصميم الهوية البصرية",
+      "description_ar": "تصميم هوية بصرية متكاملة لعلامتك التجارية",
+      "icon": "🎨",
+      "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800",
+      "base_price": 500,
+      "price_note": "500 دينار للهوية الكاملة",
+      "includes": [
+        "تصميم الشعار",
+        "بطاقات العمل",
+        "ورق رسمي",
+        "دليل الهوية البصرية",
+        "ملفات مفتوحة المصدر"
+      ]
+    },
+    {
+      "id": "serv_6",
+      "name_ar": "تطوير المواقع الإلكترونية",
+      "description_ar": "تصميم وتطوير مواقع إلكترونية احترافية متجاوبة",
+      "icon": "💻",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+      "base_price": 800,
+      "price_note": "يبدأ من 800 دينار",
+      "includes": [
+        "تصميم متجاوب",
+        "لوحة تحكم",
+        "تحسين محركات البحث",
+        "استضافة سنة مجاناً",
+        "صيانة مجانية 3 أشهر"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "name_ar": "باقة المبتدئ - سوشيال ميديا",
+      "description_ar": "باقة شهرية مثالية للشركات الناشئة وأصحاب المشاريع الصغيرة",
+      "category_id": "cat_1",
+      "price": 200,
+      "unit": "شهرياً",
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "15 منشور شهرياً",
+        "تصميم جرافيك بسيط",
+        "منصة واحدة",
+        "تقرير شهري"
+      ],
+      "custom_options": {
+        "platform": ["فيسبوك", "إنستغرام", "تويتر"],
+        "duration": ["شهر واحد", "3 أشهر", "6 أشهر"]
+      }
+    },
+    {
+      "id": "prod_2",
+      "name_ar": "باقة الاحترافي - سوشيال ميديا",
+      "description_ar": "باقة متكاملة للشركات المتوسطة مع إدارة متعددة المنصات",
+      "category_id": "cat_1",
+      "price": 400,
+      "unit": "شهرياً",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "30 منشور شهرياً",
+        "تصميم جرافيك احترافي",
+        "3 منصات",
+        "رد على التعليقات",
+        "تقارير أسبوعية"
+      ],
+      "custom_options": {
+        "platforms": ["فيسبوك + إنستغرام", "فيسبوك + تويتر", "جميع المنصات"],
+        "duration": ["شهر واحد", "3 أشهر", "6 أشهر", "سنة"]
+      }
+    },
+    {
+      "id": "prod_3",
+      "name_ar": "باقة تصوير المنتجات الأساسية",
+      "description_ar": "جلسة تصوير احترافية لمنتجاتك مع معالجة احترافية",
+      "category_id": "cat_2",
+      "price": 150,
+      "unit": "جلسة",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "جلسة 3 ساعات",
+        "حتى 30 منتج",
+        "خلفيات متنوعة",
+        "معالجة احترافية",
+        "50 صورة نهائية"
+      ],
+      "custom_options": {
+        "background": ["خلفية بيضاء", "خلفية ملونة", "خلفية طبيعية"],
+        "style": ["تصوير كلاسيكي", "تصوير إبداعي"]
+      }
+    },
+    {
+      "id": "prod_4",
+      "name_ar": "باقة إنتاج الفيديو القصير",
+      "description_ar": "فيديو دعائي قصير (30-60 ثانية) لمنتجك أو خدمتك",
+      "category_id": "cat_2",
+      "price": 400,
+      "unit": "فيديو",
+      "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "سيناريو إبداعي",
+        "تصوير احترافي",
+        "مونتاج وموسيقى",
+        "مؤثرات بصرية",
+        "3 مراجعات"
+      ],
+      "custom_options": {
+        "duration": ["30 ثانية", "60 ثانية"],
+        "style": ["رسوم متحركة", "تصوير حقيقي", "مدمج"]
+      }
+    },
+    {
+      "id": "prod_5",
+      "name_ar": "باقة التصميم الشهرية",
+      "description_ar": "اشتراك شهري للحصول على تصاميم جرافيك متنوعة",
+      "category_id": "cat_3",
+      "price": 250,
+      "unit": "شهرياً",
+      "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "20 تصميم شهرياً",
+        "تصاميم سوشيال ميديا",
+                "بوسترات دعائية",
+        "مراجعات غير محدودة",
+        "ملفات مفتوحة المصدر"
+      ],
+      "custom_options": {
+        "type": ["تصاميم سوشيال ميديا", "تصاميم طباعة", "الاثنين معاً"],
+        "duration": ["شهر واحد", "3 أشهر", "6 أشهر"]
+      }
+    },
+    {
+      "id": "prod_6",
+      "name_ar": "باقة الهوية البصرية الكاملة",
+      "description_ar": "تصميم هوية بصرية متكاملة لعلامتك التجارية",
+      "category_id": "cat_3",
+      "price": 500,
+      "unit": "مشروع",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800"
+      ],
+      "customizable": false,
+      "features": [
+        "تصميم الشعار",
+        "بطاقات العمل",
+        "ورق رسمي",
+        "دليل الهوية",
+        "ملفات مفتوحة"
+      ]
+    },
+    {
+      "id": "prod_7",
+      "name_ar": "باقة الإعلانات المبتدئ",
+      "description_ar": "حملة إعلانية ممولة على منصة واحدة لمدة شهر",
+      "category_id": "cat_4",
+      "price": 200,
+      "unit": "شهرياً",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "إدارة يومية",
+        "تصميم 3 إعلانات",
+        "تقرير أسبوعي",
+        "تحسين مستمر",
+        "استشارة مجانية"
+      ],
+      "custom_options": {
+        "platform": ["فيسبوك", "إنستغرام", "جوجل"],
+        "budget": ["100 دينار", "200 دينار", "500 دينار"]
+      }
+    },
+    {
+      "id": "prod_8",
+      "name_ar": "باقة الإعلانات الاحترافية",
+      "description_ar": "حملة إعلانية متكاملة على عدة منصات مع تحليل متقدم",
+      "category_id": "cat_4",
+      "price": 400,
+      "unit": "شهرياً",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "إدارة على 3 منصات",
+        "تصميم 10 إعلانات",
+        "تقارير يومية",
+        "A/B Testing",
+        "استشارة أسبوعية"
+      ],
+      "custom_options": {
+        "platforms": ["فيسبوك + إنستغرام", "جوجل + فيسبوك", "جميع المنصات"],
+        "duration": ["شهر", "3 أشهر", "6 أشهر"]
+      }
+    },
+    {
+      "id": "prod_9",
+      "name_ar": "باقة تطوير الموقع الأساسية",
+      "description_ar": "موقع إلكتروني احترافي من 5 صفحات مع تصميم متجاوب",
+      "category_id": "cat_5",
+      "price": 800,
+      "unit": "مشروع",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+      ],
+      "customizable": true,
+      "features": [
+        "تصميم متجاوب",
+        "5 صفحات",
+        "لوحة تحكم",
+        "استضافة سنة",
+        "صيانة 3 أشهر"
+      ],
+      "custom_options": {
+        "type": ["موقع تعريفي", "متجر إلكتروني", "مدونة"],
+        "pages": ["5 صفحات", "10 صفحات", "15 صفحة"]
+      }
+    },
+    {
+      "id": "prod_10",
+      "name_ar": "باقة الاستشارات التسويقية",
+      "description_ar": "خطة تسويقية استراتيجية شاملة لعملك",
+      "category_id": "cat_6",
+      "price": 600,
+      "unit": "مشروع",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800"
+      ],
+      "customizable": false,
+      "features": [
+        "تحليل السوق",
+        "دراسة المنافسين",
+        "استراتيجية تسويقية",
+        "خطة تنفيذية",
+        "متابعة شهرية"
+      ]
+    }
+  ]
+}
